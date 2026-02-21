@@ -37,20 +37,20 @@
                     great vegetarian options, and amazing bubble tea.</p>
                 
                 <div class="card-container">
-                    <section class="dish-card">
+                    <section class="dish-card" data-name="Thai Tea" data-price="7.25">
                         <h3>Thai Tea</h3>
                         <img src="images/Thai_tea_EDIT-removebg-preview-1-2.png" alt="Thai Tea (Image credit: https://bobabeedrinks.com/our-menu/)">
                         <p>"Classic Thai Milk Tea:" Sweet and creamy.</p>
                     </section>
-                    <section class="dish-card">
+                    <section class="dish-card" data-name="Butterfly Lemonade" data-price="7.25">
                         <h3>Butterfly Lemonade</h3>
                         <img src="images/Butterfly_lemonade_EDIT.jpg" alt="Pad Thai (Image credit: https://bobabeedrinks.com/our-menu/)">
-                        <p>"Organic lemonade combined with antioxidant butterfly tea, served with lychee jelly (caffeine free)"</p>
+                        <p>"Organic lemonade combined with antioxidant butterfly tea, served with lychee jelly (caffeine free)."</p>
                     </section>
-                    <section class="dish-card">
+                    <section class="dish-card" data-name="Taro Dream" data-price="6.75">
                         <h3>Taro Dream</h3>
                         <img src="images/Taro-Dream.png" alt="Taro Slush (Image credit: https://bobabeedrinks.com/our-menu/)">
-                        <p>"Fresh Taro smoothie, served with sweet cream"</p>
+                        <p>"Fresh Taro smoothie, served with sweet cream."</p>
                     </section>
                 </div>
             </article>
@@ -61,17 +61,17 @@
                 <p class="description">A campus classic on Tate St, serving up massive, authentic NY-style slices late into the night.</p>
                 
                 <div class="card-container">
-                    <section class="dish-card">
+                    <section class="dish-card" data-name="Cheese Slice" data-price="4.25">
                         <h3>Cheese Slice</h3>
                         <img src="images/pizzaslice.jpg" alt="Cheese Pizza (Image credit: https://www.newyorkpizzagreensboro.com/?utm_source=gbp#menu)">
                         <p>The classic staple.</p>
                     </section>
-                    <section class="dish-card">
+                    <section class="dish-card" data-name="Garlic Knots" data-price="12.50">
                         <h3>Garlic Knots</h3>
                         <img src="images/garlicknots.jpg" alt="Garlic Knots (Image credit: https://www.newyorkpizzagreensboro.com/?utm_source=gbp#menu)">
                         <p>Warm and buttery.</p>
                     </section>
-                    <section class="dish-card">
+                    <section class="dish-card" data-name="Calzone" data-price="15.75">
                         <h3>Calzone</h3>
                         <img src="images/calzone.jpg" alt="Calzone (Image credit: https://www.newyorkpizzagreensboro.com/?utm_source=gbp#menu)">
                         <p>Packed with ricotta.</p>
@@ -85,17 +85,17 @@
                 <p class="description">Situated on Spring Garden Street, this cozy pub offers fantastic burgers and a great environment to hang out.</p>
                 
                 <div class="card-container">
-                    <section class="dish-card">
-                        <h3>Class Burger</h3>
+                    <section class="dish-card" data-name="Classic Burger" data-price="14.00">
+                        <h3>Classic Burger</h3>
                         <img src="images/burger.jpg" alt="Burger (Image credit: https://www.yelp.com/biz/old-town-draught-house-grill-greensboro)">
                         <p>"Cheddar, lettuce, tomato, onion, mayo & pickles."</p>
                     </section>
-                    <section class="dish-card">
+                    <section class="dish-card" data-name="Buffalo Wings" data-price="14.00">
                         <h3>Buffalo Wings</h3>
                         <img src="images/wings.jpg" alt="Wings (Image credit: https://www.yelp.com/biz/old-town-draught-house-grill-greensboro)">
                         <p>"Ten (10) wings with your choice of sauce. Bleu cheese or ranch. Served with carrots & celery."</p>
                     </section>
-                    <section class="dish-card">
+                    <section class="dish-card" data-name="House Fried Chips" data-price="4.00">
                         <h3>House Fried Chips</h3>
                         <img src="images/chips.jpg" alt="Chips (Image credit: https://www.yelp.com/biz/old-town-draught-house-grill-greensboro)">
                         <p>Perfectly salted and cut in house.</p>
@@ -117,5 +117,12 @@
         <p>All images used are credited in the HTML of the website.</p>
     </footer>
 
+    <section id="favorites-summary" class="favorites-container">
+        <h2>Favorites Summary</h2>
+        <ul id="favorites-list"></ul>
+        <p class="total-line">Total: $<span id="total-price">0.00</span></p>
+    </section>
+
+    </main> <script src="script.js"></script>
 </body>
 </html>

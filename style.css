@@ -102,3 +102,65 @@ footer {
 .dish-card img {
     margin: 0 auto 10px auto;
 }
+
+/* Updates Below */
+
+.dish-card.favorite {
+    border: 2px solid #e74c3c;
+    background-color: #fdf2f0;
+    box-shadow: 0 4px 8px rgba(231, 76, 60, 0.2);
+}
+
+.price-tag {
+    font-weight: bold;
+    color: #27ae60;
+    margin: 10px 0;
+}
+
+.fav-btn {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.fav-btn:hover {
+    background-color: #2980b9;
+}
+
+.dish-card.favorite .fav-btn {
+    background-color: #e74c3c;
+}
+
+.dish-card.favorite .fav-btn:hover {
+    background-color: #c0392b;
+}
+
+.favorites-container {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#favorites-list {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+#favorites-list li {
+    margin-bottom: 5px;
+}
+
+.total-line {
+    font-size: 1.2em;
+    font-weight: bold;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+    margin-top: 10px;
+}

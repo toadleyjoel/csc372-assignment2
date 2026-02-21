@@ -1,2 +1,2 @@
-# csc372-assignment2
-Layouts
+# csc372-foodblog
+Layouts and Event Handling

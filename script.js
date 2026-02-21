@@ -23,12 +23,12 @@ document.addEventListener('DOMContentLoaded', () => {
         favBtn.classList.add('fav-btn');
         card.appendChild(favBtn);
 
-        // This removes spaces and special characters from the name
+        // This removes spaces and special characters from the name.
         const listItemId = `fav-${name.replace(/[^a-zA-Z0-9]/g, '-')}`;
 
         favBtn.addEventListener('click', () => {
             
-            // This checks if the card is already a favorite using classList
+            // This checks if the card is already a favorite using classList.
             const isFavorite = card.classList.contains('favorite');
 
             if (!isFavorite) {
